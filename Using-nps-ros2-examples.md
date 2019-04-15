@@ -51,7 +51,31 @@ Notes:
   so that you don't have to keep typing it.
 * Please do not modify these examples in place.  Instead, please copy them to your own work area.
 
+# Build your Custom Talker Listener
+Copy `nps_examples_cpp` to your own example:
 
-# Run this Example
-Run the talker/listener example
+    cd gits/nps-ros2-examples
+    cp -r nps_examples_cpp my_custom_examples_cpp
+
+Change your package name from `nps_examples_cpp` to `my_custom_examples_cpp`:
+
+* Change line `project(nps_examples_cpp)` in file `CMakeLists.txt`.
+* Change line `<name>nps_examples_cpp</name>` in file `package.xml`.
+
+  This way when you type `ros2 run package_name executable_name` ROS2 will use executables from your package `my_custome_examples_cpp`.
+
+* Put in your functionality.  For example change text `Hello World: ` in `src/topics/talker.cpp` to `My Hello World: `.
+
+Now build, set up to run, and then run your custom C++ talker/listener:
+
+    cd gits/nps-ros2-examples/my_custom_examples_cpp
+    colcon build
+    source ./install/local_setup.bash
+    ros2 run my_custom_examples_cpp talker
+
+and in another terminal:
+
+    cd gits/nps-ros2-examples/my_custom_examples_cpp
+    source ./install/local_setup.bash
+    ros2 run my_custom_examples_cpp listener
 
