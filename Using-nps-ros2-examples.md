@@ -1,0 +1,57 @@
+The examples here are based on https://github.com/ros2/examples.  These examples demonstrate how to download and modify the demos and examples available at https://github.com/ros2/demos and https://github.com/ros2/examples.  You may use these examples as a starting point for creating your own workspace.
+
+These examples specifically target getting your own workspace started running ROS2 Crystal on Ubuntu 18.  If you clone ROS2 examples or examples from GitHub, be sure to select the Crystal branch and not the default Master branch, which is incompatible.  To select the Crytal branch type `git checkout crystal`.  For example to clone ROS2's demos:
+
+    mkdir ~/gits
+    cd ~/gits
+    git clone https://github.com/ros2/demos.git
+    cd demos
+    git checkout crystal
+    
+
+# Download
+Create a working directory:
+
+    mkdir ~/gits
+    cd ~/gits
+
+then download this repository by cloning it from GitHub.  Clone either by:
+
+    git clone git@github.com:nps-ros2/nps-ros2-examples.git
+
+if you have RSA keys set to push changes, or
+
+    git clone https://github.com/nps-ros2/nps-ros2-examples.git
+
+if you will want to authenticate manually to push changes.
+
+# ROS2 Setup
+Install the ROS2 environment as shown here: https://github.com/nps-ros2/ns3_gazebo/wiki/Installing-the-ROS2-Environment.  Run the talker/listener demo that is distributed with the ROS2 binaries as shown there.
+
+# Build and Run the C++ Talker/Listener
+Now that the setup, above, is in place, build, set up to run, and then run the C++ talker/listener demo from this repository:
+
+    cd gits/nps-ros2-examples/nps_examples_cpp
+    colcon build
+    source ./install/local_setup.bash
+    ros2 run nps_examples_cpp talker
+
+and in another terminal:
+
+    cd gits/nps-ros2-examples/nps_examples_cpp
+    source ./install/local_setup.bash
+    ros2 run nps_examples_cpp listener
+
+Notes:
+
+* You can put `source ./install/local_setup.bash` into your .bashrc file as:
+
+      source ~/gits/nps-ros2-examples/install/local_setup.bash
+
+  so that you don't have to keep typing it.
+* Please do not modify these examples in place.  Instead, please copy them to your own work area.
+
+
+# Run this Example
+Run the talker/listener example
+
