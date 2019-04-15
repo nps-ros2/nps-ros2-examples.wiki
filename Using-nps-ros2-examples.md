@@ -62,9 +62,9 @@ Change your package name from `nps_examples_cpp` to `my_custom_examples_cpp`:
 * Change line `project(nps_examples_cpp)` in file `CMakeLists.txt`.
 * Change line `<name>nps_examples_cpp</name>` in file `package.xml`.
 
-  This way when you type `ros2 run package_name executable_name` ROS2 will use executables from your package `my_custome_examples_cpp`.
+  This way when you use the `ros2 run package_name executable_name` command and type `ros2 run my_custom_examples_cpp talker` ROS2 will use the executable from your package `my_custome_examples_cpp`.
 
-* Put in your functionality.  For example change text `Hello World: ` in `src/topics/talker.cpp` to `My Hello World: `.
+Put in your functionality.  For example change text `Hello World: ` in `src/topics/talker.cpp` to `My Hello World: `.
 
 Now build, set up to run, and then run your custom C++ talker/listener:
 
