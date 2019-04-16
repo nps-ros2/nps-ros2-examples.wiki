@@ -110,7 +110,8 @@ For Python builds, Colcon is currently not using CMake.  For now, change your pa
 
 * Change line `<name>nps_examples_py</name>` in file `package.xml`.
 * Change the two paths in file `setup.cfg`.
-* Change the package name in `setup.py`.
+* Change the package name and also the talker and listener entry points in `setup.py`.
+* Rename package directory `nps_examples_py`.
 * Rename the empty marker file under the `resource` directory.
 * Do not remove the two empty `__init__.py` files.
 
