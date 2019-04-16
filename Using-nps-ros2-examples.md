@@ -42,6 +42,8 @@ and in another terminal:
     source ./install/local_setup.bash
     ros2 run nps_examples_cpp listener
 
+Type `Ctrl-C` to stop the demo.
+
 Notes:
 
 * You can put `source ./install/local_setup.bash` into your .bashrc file as:
@@ -51,8 +53,8 @@ Notes:
   so that you don't have to keep typing it.
 * Please do not modify these examples in place.  Instead, please copy them to your own work area.
 
-# Build your Custom Talker Listener
-Copy `nps_examples_cpp` to your own example:
+# Build your Custom Talker Listener Package
+Copy `nps_examples_cpp` to your own directory, for example to `my_custom_examples_cpp`:
 
     cd gits/nps-ros2-examples
     cp -r nps_examples_cpp my_custom_examples_cpp
