@@ -46,18 +46,19 @@ Notes:
 
 * You can put `source ./install/local_setup.bash` into your .bashrc file as:
 
-      source ~/gits/nps-ros2-examples/install/local_setup.bash
+      source ~/gits/nps-ros2-examples/nps_examples_cpp/install/local_setup.bash
 
   so that you don't have to keep typing it.
 * Please do not modify these examples in place.  Instead, please copy them to your own work area.
 
-# Build your Custom Talker Listener Package
+# Build your own C++ Talker Listener Package
+Here we copy the `nps_examples_cpp` package to another directory and rename it.
 Copy `nps_examples_cpp` to your own directory, for example to `my_custom_examples_cpp`:
 
     cd gits/nps-ros2-examples
     cp -r nps_examples_cpp my_custom_examples_cpp
 
-Change your package name from `nps_examples_cpp` to `my_custom_examples_cpp`:
+For C++, Colcon uses CMake.  Change your package name from `nps_examples_cpp` to `my_custom_examples_cpp` in the Colcon and CMake files:
 
 * Change line `project(nps_examples_cpp)` in file `CMakeLists.txt`.
 * Change line `<name>nps_examples_cpp</name>` in file `package.xml`.
@@ -80,4 +81,23 @@ and in another terminal:
     ros2 run my_custom_examples_cpp listener
 
 # Build and Run the Python Talker/Listener
-Currently this does not work.
+Build, set up to run, and then run the Python talker/listener demo from this repository:
+
+    cd gits/nps-ros2-examples/nps_examples_py
+    colcon build
+    source ./install/local_setup.bash
+    ros2 run nps_examples_py talker
+
+and in another terminal:
+
+    cd gits/nps-ros2-examples/nps_examples_py
+    source ./install/local_setup.bash
+    ros2 run nps_examples_py listener
+
+Notes:
+
+* If you like, put `source ~/gits/nps-ros2-examples/nps_examples_cpp/install/local_setup.bash` in your `.bashrc` file so you don't have to keep typing it.
+* Please do not modify these examples in place. Instead, please copy them to your own work area.
+
+# Build your own Python Talker Listener Package
+
