@@ -23,7 +23,7 @@ if you have RSA keys set to push changes, or
 
     git clone https://github.com/nps-ros2/nps-ros2-examples.git
 
-if you will want to authenticate manually to push changes.
+if you are okay to authenticate manually to push changes.
 
 # ROS2 Setup
 Install the ROS2 environment as shown here: https://github.com/nps-ros2/ns3_gazebo/wiki/Installing-the-ROS2-Environment.  Run the talker/listener demo that is distributed with the ROS2 binaries as shown there.
