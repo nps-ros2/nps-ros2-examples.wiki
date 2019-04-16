@@ -60,8 +60,8 @@ Copy `nps_examples_cpp` to your own directory, for example to `my_custom_example
 
 For C++, Colcon uses CMake.  Change your package name from `nps_examples_cpp` to `my_custom_examples_cpp` in the Colcon and CMake files:
 
-* Change line `project(nps_examples_cpp)` in file `CMakeLists.txt`.
 * Change line `<name>nps_examples_cpp</name>` in file `package.xml`.
+* Change line `project(nps_examples_cpp)` in file `CMakeLists.txt`.
 
   This way when you use the `ros2 run package_name executable_name` command and type `ros2 run my_custom_examples_cpp talker` ROS2 will use the executable from your package `my_custome_examples_cpp`.
 
@@ -100,4 +100,32 @@ Notes:
 * Please do not modify these examples in place. Instead, please copy them to your own work area.
 
 # Build your own Python Talker Listener Package
+Copy the `nps_examples_py` package to another directory and rename it.
+Copy `nps_examples_py` to your own directory, for example to `my_custom_examples_py`:
+
+    cd gits/nps-ros2-examples
+    cp -r nps_examples_py my_custom_examples_py
+
+For Python builds, Colcon is currently not using CMake.  For now, change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
+
+* Change line `<name>nps_examples_py</name>` in file `package.xml`.
+* Change the two paths in file `setup.cfg`.
+* Change the package name in `setup.py`.
+* Rename the empty marker file under the `resource` directory.
+* Do not remove the two empty `__init__.py` files.
+
+Put in your functionality.  For example change text `Hello World: ` in `topics/talker.py` to `My Python Hello World: `.
+
+Now build, set up to run, and then run your custom C++ talker/listener:
+
+    cd gits/nps-ros2-examples/my_custom_examples_py
+    colcon build
+    source ./install/local_setup.bash
+    ros2 run my_custom_examples_py talker
+
+and in another terminal:
+
+    cd gits/nps-ros2-examples/my_custom_examples_py
+    source ./install/local_setup.bash
+    ros2 run my_custom_examples_py listener
 
