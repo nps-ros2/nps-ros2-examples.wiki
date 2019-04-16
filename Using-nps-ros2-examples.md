@@ -42,8 +42,6 @@ and in another terminal:
     source ./install/local_setup.bash
     ros2 run nps_examples_cpp listener
 
-Type `Ctrl-C` to stop the demo.
-
 Notes:
 
 * You can put `source ./install/local_setup.bash` into your .bashrc file as:
@@ -81,3 +79,5 @@ and in another terminal:
     source ./install/local_setup.bash
     ros2 run my_custom_examples_cpp listener
 
+# Build and Run the Python Talker/Listener
+Currently this does not work.
