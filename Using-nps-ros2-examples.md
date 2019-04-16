@@ -105,6 +105,7 @@ Copy `nps_examples_py` to your own directory, for example to `my_custom_examples
 
     cd ~/gits/nps-ros2-examples
     cp -r nps_examples_py my_custom_examples_py
+    cd my_custom_examples_py
 
 For Python builds, Colcon is currently not using CMake.  For now, change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
 
