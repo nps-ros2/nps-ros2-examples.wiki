@@ -17,13 +17,11 @@ Create a working directory:
 
 then download this repository by cloning it from GitHub.  Clone either by:
 
-    git clone git@github.com:nps-ros2/nps-ros2-examples.git
-
-if you have RSA keys set to push changes, or
-
     git clone https://github.com/nps-ros2/nps-ros2-examples.git
 
-if you are okay to authenticate manually to push changes.
+or if you are set up to use RSA keys:
+
+    git clone git@github.com:nps-ros2/nps-ros2-examples.git
 
 # ROS2 Setup
 Install the ROS2 environment as shown here: https://github.com/nps-ros2/ns3_gazebo/wiki/Installing-the-ROS2-Environment.  Run the talker/listener demo that is distributed with the ROS2 binaries as shown there.
