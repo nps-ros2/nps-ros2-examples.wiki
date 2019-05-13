@@ -96,7 +96,9 @@ Copy `nps_examples_py` to your own directory, for example to `my_custom_examples
     cp -r nps_examples_py my_custom_examples_py
     cd my_custom_examples_py
 
-For Python builds, Colcon is currently not using CMake.  For now, change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
+For Python builds, Colcon internally uses `setup` from the Python `distutils` package rather than using CMake as was done for C++.  As a result, setup requirements will be a bit different.
+
+Change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
 
 * Change line `<name>nps_examples_py</name>` in file `package.xml`.
 * Change the two paths in file `setup.cfg`.
@@ -107,7 +109,7 @@ For Python builds, Colcon is currently not using CMake.  For now, change your pa
 
 Put in your functionality.  For example change text `Hello World: ` in `topics/talker.py` to `My Python Hello World: `.
 
-Now build, set up to run, and then run your custom C++ talker/listener:
+Now build, set up to run, and then run your custom Python talker/listener:
 
     cd ~/gits/nps-ros2-examples/my_custom_examples_py
     colcon build
@@ -121,7 +123,7 @@ and in another terminal:
     ros2 run my_custom_examples_py listener
 
 # Working with Other ROS2 Examples
-These examples specifically target getting your own workspace started running ROS2 Crystal on Ubuntu 18.  If you clone ROS2 examples or demos from https://github.com/ros2, be sure to select the Crystal branch and not the default Master branch, which is incompatible.  To select the Crytal branch type `git checkout crystal` after cloning.  For example to clone ROS2's demos:
+The examples here specifically target running your own workspace using ROS2 Crystal on Ubuntu 18.  If you clone ROS2 examples or demos from https://github.com/ros2, be sure to select the Crystal branch and not the default Master branch, which is incompatible.  To select the Crytal branch type `git checkout crystal` after cloning.  For example clone ROS2's demos and make them compatible with Crystal as follows:
 
     mkdir ~/gits
     cd ~/gits
