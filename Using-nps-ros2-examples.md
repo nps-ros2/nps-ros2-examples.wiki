@@ -96,9 +96,7 @@ Copy `nps_examples_py` to your own directory, for example to `my_custom_examples
     cp -r nps_examples_py my_custom_examples_py
     cd my_custom_examples_py
 
-For Python builds, Colcon internally uses `setup` from the Python `distutils` package rather than using CMake as was done for C++.  As a result, setup requirements will be a bit different.
-
-Change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
+For Python builds, Colcon internally uses `setup` from the Python `distutils` package rather than using CMake as was done for C++.  As a result, setup requirements will be a bit different.  Change your package name from `nps_examples_py` to `my_custom_examples_py` in Colcon and Python build tool files as follows:
 
 * Change line `<name>nps_examples_py</name>` in file `package.xml`.
 * Change the two paths in file `setup.cfg`.
@@ -121,6 +119,11 @@ and in another terminal:
     cd ~/gits/nps-ros2-examples/my_custom_examples_py
     source ./install/local_setup.bash
     ros2 run my_custom_examples_py listener
+
+Note that when you run `colcon build` from `~/gits/nps-ros2-examples/my_custom_examples_py` it creates script `~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash` which defines global variables so that ROS2 can find your package and its executable files.  You may want to add this to your `.bashrc` file so that your package may be visible when you open a command window:
+
+    source ~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash
+
 
 # Working with Other ROS2 Examples
 The examples here specifically target running your own workspace using ROS2 Crystal on Ubuntu 18.  If you clone ROS2 examples or demos from https://github.com/ros2, be sure to select the Crystal branch and not the default Master branch, which is incompatible.  To select the Crytal branch type `git checkout crystal` after cloning.  For example clone ROS2's demos and make them compatible with Crystal as follows:
