@@ -120,10 +120,16 @@ and in another terminal:
     source ./install/local_setup.bash
     ros2 run my_custom_examples_py listener
 
-Note that when you run `colcon build` from `~/gits/nps-ros2-examples/my_custom_examples_py` it creates script `~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash` which defines global variables so that ROS2 can find your package and its executable files.  You may want to add this to your `.bashrc` file so that your package may be visible when you open a command window:
+# Tips
 
-    source ~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash
+* When you run `colcon build` from `~/gits/nps-ros2-examples/my_custom_examples_py` it creates script `~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash` which defines global variables so that ROS2 can find your package and its executable files.  You may want to add this to your `.bashrc` file so that your package may be visible when you open a command window:
 
+      source ~/gits/nps-ros2-examples/my_custom_examples_py/install/local_setup.bash
+
+* During the evolution of your work you may create programs that you later decide to rename or remove.  Colcon will not delete programs that it previously built.  To completely clean up after Colcon you may delete the `build`, `install`, and `log` directories that it creates:
+
+      cd ~/gits/nps-ros2-examples/my_custom_examples_py
+      rm -rf build install log
 
 # Working with Other ROS2 Examples
 The examples here specifically target running your own workspace using ROS2 Crystal on Ubuntu 18.  If you clone ROS2 examples or demos from https://github.com/ros2, be sure to select the Crystal branch and not the default Master branch, which is incompatible.  To select the Crytal branch type `git checkout crystal` after cloning.  For example clone ROS2's demos and make them compatible with Crystal as follows:
