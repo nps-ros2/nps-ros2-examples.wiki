@@ -9,11 +9,11 @@ Specifically, the default security policy provides encryption and authentication
       ros2 security create_key alternate_policy_keys /talker
       ros2 security create_key alternate_policy_keys /listener
 
-* Create permissions for the talker and listener using the SROS2 demo policy files which, for your convenience, have been copied to `~/gits/nps-ros2-examples/example_policy/policies`:
+* Create permissions for the talker and listener using the SROS2 demo policy files which, for your convenience, have been copied to `~/gits/nps-ros2-examples/example_security_policies`:
 
       cd ~/sros2_demo
-      ros2 security create_permission alternate_policy_keys /talker ~/gits/nps-ros2-examples/example_policy/policies/sample_policy.xml
-      ros2 security create_permission alternate_policy_keys /listener ~/gits/nps-ros2-examples/example_policy/policies/sample_policy.xml
+      ros2 security create_permission alternate_policy_keys /talker ~/gits/nps-ros2-examples/example_security_policies/sample_policy.xml
+      ros2 security create_permission alternate_policy_keys /listener ~/gits/nps-ros2-examples/example_security_policies/sample_policy.xml
 
   These permissions enforce access control by additionally requiring that the `talker` and `listener` nodes only publish and subscribe to the topic named `chatter`.
 
