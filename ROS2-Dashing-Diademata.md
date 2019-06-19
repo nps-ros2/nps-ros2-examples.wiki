@@ -10,4 +10,4 @@ Recommendation going forward:
 
 * Be familiar with and provide support for latest release.
 * Recommend latest ROS2 for new projects.
-* Beware of deprecations.
+* Beware of deprecations for long-running projects.
