@@ -1,7 +1,7 @@
-The examples here are based on https://github.com/ros2/examples.  These examples demonstrate how to download and modify the demos and examples available at https://github.com/ros2/demos and https://github.com/ros2/examples.  You may use these examples as a starting point for creating your own workspace.
+The examples here are based on https://github.com/ros2/examples.  These examples demonstrate how to download and modify the demos and examples available at https://github.com/ros2/demos and https://github.com/ros2/examples.  You may use these examples as a starting point for creating your ROS2 projects.
 
 # Preparation
-These examples expect a ROS2 environment setup as shown here: https://github.com/nps-ros2/ns3_gazebo/wiki/Installing-the-ROS2-Environment.  If you get the chance, please also run the talker/listener demo as shown there.
+These examples expect a ROS2 environment setup as shown in [[Installing-the-ROS2-Environment]].  If you get the chance, please also run the talker/listener demo as shown there.
 
 # Download `nps-ros2-examples`
 These examples extend examples provided in this repository.  To install this repository: create a working directory:
@@ -17,7 +17,8 @@ or if you are set up to use RSA keys:
 
     git clone git@github.com:nps-ros2/nps-ros2-examples.git
 
-# Build and Run the C++ Talker/Listener
+# C++ Example
+## Build and Run the C++ Talker/Listener
 Now that the setup, above, is in place, build, set up to run, and then run the C++ talker/listener demo from this repository:
 
     cd ~/gits/nps-ros2-examples/nps_examples_cpp
@@ -40,7 +41,7 @@ Notes:
   so that you don't have to keep typing it.
 * Please do not modify these examples in place.  Instead, please copy them to your own work area.
 
-# Build your own C++ Talker Listener Package
+## Build your own C++ Talker Listener Package
 Here we copy the `nps_examples_cpp` package to another directory and rename it.
 Copy `nps_examples_cpp` to your own directory, for example to `my_custom_examples_cpp`:
 
@@ -69,7 +70,8 @@ and in another terminal:
     source ./install/local_setup.bash
     ros2 run my_custom_examples_cpp listener
 
-# Build and Run the Python Talker/Listener
+# Python Example
+## Build and Run the Python Talker/Listener
 Build, set up to run, and then run the Python talker/listener demo from this repository:
 
     cd ~/gits/nps-ros2-examples/nps_examples_py
@@ -88,7 +90,7 @@ Notes:
 * If you like, put `source ~/gits/nps-ros2-examples/nps_examples_cpp/install/local_setup.bash` in your `.bashrc` file so you don't have to keep typing it.
 * Please do not modify these examples in place. Instead, please copy them to your own work area.
 
-# Build your own Python Talker Listener Package
+## Build your own Python Talker Listener Package
 Copy the `nps_examples_py` package to another directory and rename it.
 Copy `nps_examples_py` to your own directory, for example to `my_custom_examples_py`:
 
