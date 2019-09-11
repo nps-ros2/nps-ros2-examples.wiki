@@ -11,11 +11,7 @@ Once setup is complete, please verify the installation by running the talker-lis
 Install Ubuntu 18 from an `.iso` image: https://howtoubuntu.org/how-to-install-ubuntu-18-04-bionic-beaver.
 
 # Download this Repository
-Download this repository for access to its scripts and code.  To clone:
-
-    mkdir ~/gits
-    cd ~/gits
-    git clone https://github.com/nps-ros2/ns3_gazebo.git
+Download this repository for access to its scripts and code as described in [[Home]].
 
 # Install ROS2
 Install the latest version of ROS2: https://index.ros.org//doc/ros2/Installation/Linux-Install-Binary/.  You may run this script to automate this process:
