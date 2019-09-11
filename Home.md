@@ -1,12 +1,12 @@
 Welcome to the nps-ros2-examples wiki!
 
 # Download
+For consistency with documentation, we suggest cloning under `~/gits`:
 
-* Download Zip: From https://github.com/nps-ros2/nps-ros2-examples Press the `Clone or download` button.
-* Clone:
+    mkdir ~/gits
+    cd gits
+    git clone https://github.com/nps-ros2/nps-ros2-examples.git
 
-      git clone https://github.com/nps-ros2/nps-ros2-examples.git
+Developers with RSA key installed may prefer this:
 
-* Clone for developers with RSA:
-
-      git clone git@github.com:nps-ros2/nps-ros2-examples.git
+    git clone git@github.com:nps-ros2/nps-ros2-examples.git
