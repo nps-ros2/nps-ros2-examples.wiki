@@ -11,7 +11,7 @@ Once setup is complete, please verify the installation by running the talker-lis
 Install Ubuntu 18 from an `.iso` image: https://howtoubuntu.org/how-to-install-ubuntu-18-04-bionic-beaver.
 
 # Download this Repository
-Download this repository for access to its scripts and code.  To clone ns3_gazebo:
+Download this repository for access to its scripts and code.  To clone:
 
     mkdir ~/gits
     cd ~/gits
