@@ -16,7 +16,7 @@ Download this repository for access to its scripts and code as described in [[Ho
 # Install ROS2
 Install the latest version of ROS2: https://index.ros.org//doc/ros2/Installation/Linux-Install-Binary/.  You may run this script to automate this process:
 
-    cd ~/gits/ns3_gazebo/scripts
+    cd ~/gits/nps-ros2-examples/scripts
     ./install_ros2_dashing_binaries.bash
 
 This installation will fail if global variables are set for another ROS2 installation, for example if they are set by your `.bashrc` file.  We typically define global variables and source setup scripts in our `.bashrc` file so that global variables are defined when we open a new command window.  The easiest way to undefine global variables from a shell window is to remove any ROS2 definitions from our `.bashrc` file, close the shell window so we don't accidentally use it, then open a new shell window.
