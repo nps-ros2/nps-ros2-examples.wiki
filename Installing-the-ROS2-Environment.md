@@ -39,18 +39,18 @@ Global variables must be set in your command window so that the following can ha
 
 Global variables are set by exporting them in your command window shell.  This can be done by exporting them directly, by sourcing a script that exports them, or by updating your `~/.bashrc` file so that it sets them when your command window opens up.  We recommend that you use the `~/.bashrc` approach and then close and open all command windows so that your ROS2 and Security global variables will be exported and present when you open new ones.
 
-Put the following ROS2 setup code at the bottom of your `~/.bashrc` file so it can execute when your command windows are opened.  Alternatively, run this ROS2 setup code in your command windows before running ROS2 code.  If you did not generate security keys then do not put in the `Security` part:
+Put the following ROS2 setup code at the bottom of your `~/.bashrc` file so it can execute when your command windows are opened:
 
     # ROS2 Dashing
     source /opt/ros/dashing/setup.bash
+
+If you will be working with security keys, then also put in this `Security` part.  You may then disable Security by changing `export ROS_SECURITY_ENABLE=true` to `export ROS_SECURITY_ENABLE=false`.
 
     # Security
     export ROS_SECURITY_ROOT_DIRECTORY=~/sros2_demo/demo_keys
     export ROS_SECURITY_ENABLE=true
     # export ROS_SECURITY_ENABLE=false
     export ROS_SECURITY_STRATEGY=Enforce
-
-You may disable Security by changing `export ROS_SECURITY_ENABLE=true` to `export ROS_SECURITY_ENABLE=false`.
 
 # Verify your Installation
 Verify your installation by running the talker-listener demo:
