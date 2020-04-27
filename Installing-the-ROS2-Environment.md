@@ -44,7 +44,7 @@ Put the following ROS2 setup code at the bottom of your `~/.bashrc` file so it c
     # ROS2 Dashing
     source /opt/ros/dashing/setup.bash
 
-If you will be working with security keys, then also put in this `Security` part.  You may then disable Security by changing `export ROS_SECURITY_ENABLE=true` to `export ROS_SECURITY_ENABLE=false`.
+If you will be working with security keys, then also put in this `Security` part.  When using this, you may disable Security by changing `export ROS_SECURITY_ENABLE=true` to `export ROS_SECURITY_ENABLE=false`.
 
     # Security
     export ROS_SECURITY_ROOT_DIRECTORY=~/sros2_demo/demo_keys
